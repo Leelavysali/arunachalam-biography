@@ -1,26 +1,84 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Login Page</title>
 </head>
+
+<style>
+    body {
+        background-color: rgb(76, 76, 171);
+        background-image: url(https://img.pikbest.com/png-images/20240614/lord-shiva-the-destroyer-silhouette-vector_10619726.png!bw700);
+        background-repeat: no-repeat;
+        background-position: right center;
+        background-size: 25%;
+        height: 100vh;
+        margin: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .parent {
+        background: #9fbed0;
+        width: 25%;
+        padding: 30px;
+        font-family: sans-serif;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        border-radius: 10px;
+    }
+
+    .form-field input {
+        padding: 10px;
+        width: 100%;
+        border-radius: 5px;
+        border: none;
+        box-sizing: border-box;
+    }
+
+    .link a {
+        font-size: small;
+        text-decoration: none;
+        color: rgb(31, 31, 109);
+    }
+
+    button {
+        padding: 10px;
+        border: none;
+        border-radius: 5px;
+        background-color: black;
+        color: white;
+        width: 100%;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: #222;
+    }
+</style>
+
 <body>
-     <form action="./arunachalam.html" method="">
-     <h2><b>Hi Welcome To Login Page</b></h2>
-     <p>
-       <input type="email" placeholder="enter  your email" name="email" required/>
-        <p>
-            <input type="password" placeholder="enter  your pass" name="password" required />
-        </p>
+    <form align="center" class="parent" action="./arunachalam.html">
+        <h2>Hi Welcome To Login Page</h2>
 
-        <a href="./forgetform.html">forget password</a>
-        <br/>
-        <br/>
-         <button>Login
-        </button>
-        </form>
+        <div class="form-field">
+            <input type="email" placeholder="Enter your email" name="email" required />
+        </div>
 
-    
+        <div class="form-field">
+            <input type="password" placeholder="Enter your password" name="password" required />
+        </div>
+
+        <div class="link">
+            <a href="./forgetform.html">Forgot password?</a>
+        </div>
+
+        <button>Login</button>
+    </form>
 </body>
+
 </html>
